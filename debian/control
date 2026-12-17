@@ -1,0 +1,12 @@
+Source: texlive-domaincoloring
+Section: tex
+Priority: optional
+Maintainer: Roman Karnakov <karnakov.rom@yandex.ru>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://ctan.org/pkg/domaincoloring
+
+Package: texlive-domaincoloring
+Architecture: all
+Depends: ${misc:Depends}, texlive-luatex
+Description: Draw colored representations of complex functions. Domain coloring is a technique for visualizing complex functions. This package calculates complex functions with the help of Lua.

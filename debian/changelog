@@ -1,0 +1,5 @@
+texlive-domaincoloring (0.05-1) unstable; urgency=medium
+
+  * Initial Debian package.
+
+ -- Roman Karnakov <karnakov.rom@yandex.ru>  Fri, 18 Dec 2026 12:00:00 +0300

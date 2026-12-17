@@ -1,0 +1,7 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: domaincoloring
+Source: https://ctan.org/pkg/domaincoloring
+
+Files: *
+Copyright: 2024 Herbert Voß
+License: LPPL-1.3c
